@@ -306,9 +306,10 @@ h1, h2, h3 {
 @media screen and (max-width: 480px) {
 
     .main {
-        width: 95%;
-        padding: 20px;
-    }
+    width: 95%;
+    padding: 20px;
+    box-sizing: border-box;
+}
 
     .album-box {
         width: 90%;
