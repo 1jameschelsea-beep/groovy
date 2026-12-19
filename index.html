@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<head>
+<title>groovy.</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="style.css" rel="stylesheet" type="text/css">
+<script type="module" src="script.js"></script>
+<link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+
+<body>
+
+    <div class="background-image" id="background-image"></div>
+
+
+    <nav class="nav">
+        <h1>groovy.</h1>
+    </nav>
+
+
+    <div class="main">
+
+    <div class="date-and-title">
+        <h2 id="song-date"></h2>
+        <h3 id="feature">featured on :</h3> 
+        <h3 id="album-title"></h3> 
+    </div>
+
+    <div class="album-box" id="album-image"></div>
+    <h1 id="song-title"></h1>
+    <p class="artist-name" id="artist-name"></p>
+
+    <h1></h1>
+
+   <div class="music-player">
+
+    <div class="player-controls">
+        <img src="img/music-back.svg" alt="Previous day's song" id="previous-song">
+        <img src="img/music-pause.svg" alt="Pause">
+        <img src="img/music-forward.svg" alt="Next song">
+    </div>
+
+    <div class="duration">
+        <p class="time-start">0:00</p>
+        <div class="music bar"></div>
+        <p class="time-end" id="song-duration"></p>
+    </div>
+    </div>
+
+
+    <h1 class="lyrics" id ="lyrics">Lyrics</h1>
+    <p class="lyric-box" id="song-lyrics"></p>
+
+    </div>
+
+    <div class="discussion-board" id="discussion-board">
+
+        <div class="discussion-heading">
+            <h1 class="db-title">Discussion Board</h1>
+            <h2 class="db-subhead">be civil.</h2>
+        </div>
+
+        <div class="discussion-form">
+
+            <label for="name">name</label>
+            <input type="text" name="name" id="name" placeholder="insert name here..." required>
+
+            <label for="comment">discussion</label>
+            <textarea id="comment" placeholder="insert comments here..." rows="3" required>
+            </textarea>
+
+            <button id="add">post</button>
+
+        <div class="discussion-posts">
+        <h2>the conversation.</h2>
+
+        <div class="discussion-posts">
+        <ul id="chat"></ul>
+        </div>
+
+</div>
+    </div>
+    </div>
+
+</body>
+</html>

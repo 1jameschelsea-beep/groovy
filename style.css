@@ -1,0 +1,343 @@
+
+/* basic font */ @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*funky font */@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: 'VT323', monospace;
+    letter-spacing: 5px;  
+    color: white;
+    text-align: center;
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 10px 5%;
+    box-sizing: border-box;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    background: rgba(70, 70, 70, 0.35);
+    backdrop-filter: blur(12px);
+    z-index: 100;
+}
+
+.nav h1 {
+    font-family: 'VT323', monospace;
+    font-size: 32px;
+    color: white;
+    margin: auto;
+    letter-spacing: 1px;
+}
+
+.nav h1:hover {
+    color: #999999;
+    transition: color 0.2s ease-in;
+}
+
+/* -------------------- MAIN STYLING -------------------- */
+
+.background-image {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(15px);
+    transform: scale(1.05);
+    z-index: -2;
+}
+
+.background-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.main {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 30px 0;
+    position: relative;
+}
+
+/* -------------------- DYNAMIC ELEMENTS INFO -------------------- */
+
+
+
+.album-title {
+    margin: 0;
+    padding: 0;
+}
+
+#feature {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    padding: 0;
+    margin: 0;
+}
+
+#song-date {
+    font-family: 'VT323', monospace;
+    font-size: 24px;
+    margin-bottom: 10px;
+
+}
+
+#song-title {
+    font-family: 'VT323', monospace;
+    font-size: 48px;
+    letter-spacing: 1px;
+    margin: auto;
+}
+
+.artist-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin: auto;
+    margin-top: 15px;
+}
+
+
+/* -------------------- ALBUM BOX STYLES -------------------- */
+
+.album-box {
+    width: 500px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin: 40px auto;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.album-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+} 
+
+
+
+/* ------------------ MUSIC PLAYER STYYLES -------------------------- */
+.music-player {
+    width: 100%;
+    margin: 30px auto;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 20px;
+}
+
+.player-controls img {
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+
+.player-controls img:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease-in;
+}
+
+.time-start,
+.time-end {
+    color: white;
+    font-size: 12px;
+    margin: 0;
+    min-width: 35px;
+}
+
+.time-start {
+    text-align: left;
+}
+
+.time-end {
+    text-align: right;
+}
+
+.music.bar {
+    flex: 1;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    overflow: hidden; 
+}
+
+
+/* ------------------ LYRICS STYLES -------------------------- */
+
+.lyric-box {
+    white-space: pre-line;
+    line-height: 1.8;
+}
+
+/* ------------------ DISCUSSION BOARD -------------------------- */
+
+.discussion-board {
+    margin: auto;
+    align-items: center;
+    padding: 30px;
+    background: rgba(70, 70, 70, 0.699);
+}
+
+.db-title {
+    font-family: 'VT323', monospace;
+    font-size: 38px;
+    color: white;
+    margin-bottom: 0;
+}
+
+.db-subhead {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: white;
+    margin-top: 0;
+}
+
+.discussion-form {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 60%;
+    gap: 10px;
+}
+
+.discussion-form input,
+.discussion-form textarea {
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.discussion-form button {
+    width: 80px;
+    padding: 10px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: auto;
+}
+
+.discussion-form button:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+
+.discussion-posts {
+    width: 60%;
+    margin: 50px auto;
+    color: white;
+}
+
+.discussion-posts h2 {
+    font-family: 'VT323', monospace;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#chat strong {
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+}
+
+#chat p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+#chat {
+    list-style: none;
+    padding: 0;
+}
+
+#chat li {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    overflow-wrap: break-word;
+}
+
+
+
+/* -------------------- MEDIA QUERIRES -------------------- */
+
+@media screen and (max-width: 768px) {
+
+    .album-box {
+        width: 400px;
+        height: 400px;
+    }
+
+    .discussion-form,
+    .discussion-posts {
+        width: 80%;
+}
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .main {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .album-box {
+        width: 90%;
+        height: auto;
+    }
+
+    #song-title {
+        font-size: 36px;
+    }
+
+    #feature {
+        font-size: 15px;
+    }
+
+    .player-controls {
+        gap: 20px;
+    }
+
+    .discussion-board {
+        padding: 15px;
+    }
+
+    .discussion-form,
+    .discussion-posts {
+        width: 95%;
+    }
+
+    .db-title {
+        font-size: 32px;
+    }
+
+}
